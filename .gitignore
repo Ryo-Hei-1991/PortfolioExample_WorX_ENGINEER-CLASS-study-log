@@ -1,27 +1,75 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
+# Dependencies
 /node_modules
+node_modules/
+/.pnp
+.pnp.*
 
-# next.js
+# Next.js
 /.next/
 /out/
-
-# production
 /build
 
-# debug
+# Production
+/dist
+/output
+
+# Logs
+logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+lerna-debug.log*
 .pnpm-debug.log*
 
-# env files
+# Environment variables
+.env
+.env.*
 .env*
+!.env.example
 
-# vercel
+# Vercel
 .vercel
 
-# typescript
+# TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Test and coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.turbo
+.nx/cache
+
+# Package managers
+.pnpm-store
+.npm
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Editor
+.vscode-test
+*.swp
+
+# Other build tools
+.nuxt
+.output
+.svelte-kit/
+.astro/
+.vuepress/dist
+.docusaurus
+.serverless/
+.firebase/
+.dynamodb/
