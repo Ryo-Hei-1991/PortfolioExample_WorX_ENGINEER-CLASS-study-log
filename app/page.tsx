@@ -16,7 +16,7 @@ const categories = ['プログラミング', '語学', '資格・検定', '読�
 
 export default function Page() {
   const supabase = getSupabaseClient()
-  const [search, setSearch] = useState('')
+  const [searchKeyword, setSearch] = useState('')
   const [draft, setDraft] = useState<RecordDraft>(emptyDraft)
   const [editingId, setEditingId] = useState<string | null>(null)
   const [formError, setFormError] = useState('')
@@ -59,9 +59,9 @@ export default function Page() {
   )
 
   const filteredRecords = useMemo(() => {
-    const keyword = search.trim().toLocaleLowerCase()
+    const keyword = searchKeyword.trim().toLocaleLowerCase()
     return records.filter((record) => !keyword || `${record.title} ${record.category} ${record.content}`.toLocaleLowerCase().includes(keyword))
-  }, [records, search])
+  }, [records, searchKeyword])
 
   const totalMinutes = records.reduce((total, record) => total + record.study_minutes, 0)
   const hours = Math.floor(totalMinutes / 60)
@@ -245,7 +245,7 @@ export default function Page() {
                 </div>
                 <label className="relative block sm:w-72" htmlFor="search">
                   <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground" size={17} aria-hidden="true" />
-                  <input id="search" type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="キーワードで検索" className="h-11 w-full rounded-lg border border-input bg-card pl-10 pr-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring" />
+                  <input id="search" type="search" value={searchKeyword} onChange={(event) => setSearch(event.target.value)} placeholder="キーワードで検索" className="h-11 w-full rounded-lg border border-input bg-card pl-10 pr-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring" />
                 </label>
               </div>
               {actionError && <p role="alert" className="mb-4 text-sm font-medium text-destructive">{actionError}</p>}
@@ -259,8 +259,8 @@ export default function Page() {
               ) : filteredRecords.length === 0 ? (
                 <div className="rounded-2xl border border-dashed border-border bg-card px-5 py-14 text-center">
                   <span className="mx-auto flex size-12 items-center justify-center rounded-full bg-muted text-muted-foreground"><BookOpen size={22} aria-hidden="true" /></span>
-                  <h3 className="mt-4 font-semibold">{search ? '一致する記録がありません' : '学習記録はまだありません'}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{search ? '別のキーワードで検索してみてください。' : '最初の学習記録を追加してみましょう。'}</p>
+                  <h3 className="mt-4 font-semibold">{searchKeyword ? '一致する記録がありません' : '学習記録はまだありません'}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{searchKeyword ? '別のキーワードで検索してみてください。' : '最初の学習記録を追加してみましょう。'}</p>
                 </div>
               ) : (
                 <ul className="flex flex-col gap-3">
