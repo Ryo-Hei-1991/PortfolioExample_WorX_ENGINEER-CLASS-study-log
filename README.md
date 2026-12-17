@@ -23,24 +23,24 @@ URL:https://study-log-woad.vercel.app/
 
 
 # 使用技術
-・フロントエンド Next.js 
-・UIライブラリ React 
-・言語 TypeScript 
-・CSS Tilwid CSS 
-・バックエンド・DB　Supabase 
-・認証機能 Supabase Auth 
-・データベース ProstgreSQL 
-・開発環境 VSCode 
-・バージョン管理　Git/Github 
-・開発支援 vo ChatGPT 
+・フロントエンド Next.js<br>
+・UIライブラリ React<br>
+・言語 TypeScript<br>
+・CSS Tilwid CSS<br>
+・バックエンド・DB　Supabase<br>
+・認証機能 Supabase Auth<br>
+・データベース ProstgreSQL<br>
+・開発環境 VSCode<br>
+・バージョン管理　Git/Github<br>
+・開発支援 vo ChatGPT<br>
 
 # 技術選定理由
 
-・Next.js・React：画面の構築や機能の実装を効率的に行うため。 
-・TypeScript：型定義によってエラーを防ぎ、保守性を高めるため。 
-・Tailwind CSS：シンプルで統一感のあるデザインを効率的に作成するため。 
-・Supabase：データベースとユーザー認証機能をまとめて管理するため。 
-・Git / GitHub：ソースコードの変更履歴を管理するため。 
+・Next.js・React：画面の構築や機能の実装を効率的に行うため。<br>
+・TypeScript：型定義によってエラーを防ぎ、保守性を高めるため。<br>
+・Tailwind CSS：シンプルで統一感のあるデザインを効率的に作成するため。<br> 
+・Supabase：データベースとユーザー認証機能をまとめて管理するため。<br>
+・Git / GitHub：ソースコードの変更履歴を管理するため。<br>
 
 # 機能一覧
 
