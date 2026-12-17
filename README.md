@@ -70,7 +70,7 @@ URL:https://study-log-woad.vercel.app/
 [アプリの改善案_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1RRwqLaLSOVAtoKPcMRbPFl3kEtnhWglLUZOOgJ_vIo4/edit?gid=0#gid=0)
 
 # 備考
-・　活用した生成AIとその用途
+・　活用した生成AIとその用途<br>
 ChatGPT：要件定義、設計、各種リサーチ<br>
 v0：アプリのモック作成<br>
 GitHub Copilot Chat：ローカル環境でのコードの修正相談<br>
