@@ -34,6 +34,12 @@ URL:https://study-log-woad.vercel.app/
 ・バージョン管理　Git/Github<br>
 ・開発支援 vo ChatGPT<br>
 
+# 設計ドキュメント
+
+[要件定義・基本設計・詳細設計の一覧_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1mFKZac0hiBws6AR_IVVAqZKjL0HlQUUsAMUwJTMTNfg/edit?gid=983827669#gid=983827669)
+
+詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocsディレクトリに格納しています[こちらからアクセス](https://github.com/Ryo-Hei-1991/PortfolioExample_WorX_ENGINEER-CLASS-study-log/tree/main/docs)
+
 # 技術選定理由
 
 ・Next.js・React：画面の構築や機能の実装を効率的に行うため。<br>
@@ -55,6 +61,20 @@ URL:https://study-log-woad.vercel.app/
 | 学習記録管理 | 学習記録削除 | 不要になった学習記録を削除する。 |
 | データ管理 | ユーザー別データ管理 | ログインユーザー本人の学習記録のみ閲覧・操作できるようにする。 |
 | 画面表示 | レスポンシブ対応 | PC・スマートフォンの画面サイズに合わせて表示を最適化する。 |
+
+# テスト・修正の設計及び実施書
+[テスト・修正の設計及び実施書_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1CB1yvSED4YrRBtk8GePJjQHOmxNsNQQbH-vbEjNMKOw/edit?gid=799863560#gid=799863560)
+
+# アプリの改善案
+
+[アプリの改善案_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1RRwqLaLSOVAtoKPcMRbPFl3kEtnhWglLUZOOgJ_vIo4/edit?gid=0#gid=0)
+
+# 備考
+・　活用した生成AIとその用途
+ChatGPT：要件定義、設計、各種リサーチ<br>
+v0：アプリのモック作成<br>
+GitHub Copilot Chat：ローカル環境でのコードの修正相談<br>
+
 
 # 補足
 1. CRUD処理：学習記録の登録・表示・編集・削除を実装
