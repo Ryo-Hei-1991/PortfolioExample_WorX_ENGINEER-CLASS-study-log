@@ -33,6 +33,8 @@ URL:https://study-log-woad.vercel.app/
 ・開発環境 VSCode<br>
 ・バージョン管理　Git/Github<br>
 ・開発支援 vo ChatGPT<br>
+・テスト・デバッグ：DevTools（Chrome）<br>
+・CI/CD：GitHub Actions（ESLint）<br>
 
 # 設計ドキュメント
 
