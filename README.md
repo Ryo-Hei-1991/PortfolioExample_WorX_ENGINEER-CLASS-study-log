@@ -26,7 +26,7 @@ URL:https://study-log-woad.vercel.app/
 ・フロントエンド Next.js<br>
 ・UIライブラリ React<br>
 ・言語 TypeScript<br>
-・CSS Tilwid CSS<br>
+・CSS Tailwind CSS<br>
 ・バックエンド Next.js<br>
 ・認証機能 Supabase Auth<br>
 ・データベース Supabase<br>
