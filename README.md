@@ -27,9 +27,9 @@ URL:https://study-log-woad.vercel.app/
 ・UIライブラリ React<br>
 ・言語 TypeScript<br>
 ・CSS Tilwid CSS<br>
-・バックエンド・DB　Supabase<br>
+・バックエンド Next.js<br>
 ・認証機能 Supabase Auth<br>
-・データベース ProstgreSQL<br>
+・データベース Supabase<br>
 ・開発環境 VSCode<br>
 ・バージョン管理　Git/Github<br>
 ・開発支援 vo ChatGPT<br>
